@@ -19,9 +19,10 @@ I set it up for solo founders building in a home lab and for privacy-conscious c
 ### Find me
 
 <p>
-  <a href="https://www.saifpasha.com"><img src="assets/btn-site.png" alt="saifpasha.com" height="40"></a>
-  <a href="https://huggingface.co/saifpasha"><img src="assets/btn-hf.png" alt="Hugging Face" height="40"></a>
-  <a href="https://www.youtube.com/@saifpasha_com"><img src="assets/btn-youtube.png" alt="YouTube" height="40"></a>
-  <a href="https://www.linkedin.com/in/thesaifpasha"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="40"></a>
-  <a href="https://x.com/thesaifpasha"><img src="assets/btn-x.png" alt="X" height="40"></a>
+  <a href="https://www.saifpasha.com"><img src="assets/btn-site.png" alt="saifpasha.com" height="34"></a>
+  <a href="https://huggingface.co/saifpasha"><img src="assets/btn-hf.png" alt="Hugging Face" height="34"></a>
+  <a href="https://www.youtube.com/@saifpasha_com"><img src="assets/btn-youtube.png" alt="YouTube" height="34"></a>
+  <a href="https://www.linkedin.com/in/thesaifpasha"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="34"></a>
+  <a href="https://x.com/thesaifpasha"><img src="assets/btn-x.png" alt="X" height="34"></a>
 </p>
+
