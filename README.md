@@ -10,10 +10,18 @@ I set it up for solo founders building in a home lab and for privacy-conscious c
 
 ### What I build
 
-- [LGTM](https://github.com/thesaifpasha/LGTM), the Claude Code orchestration framework my team's client work runs on
-- Local AI setups on open models, sized to the hardware, from one RTX card to a team server
-- AI products and agents through [Silverthread Labs](https://silverthreadlabs.com)
+<p>
+  <a href="https://github.com/thesaifpasha/LGTM"><img src="assets/card-lgtm.png" alt="LGTM, Claude Code orchestration" width="32%"></a>
+  <a href="https://www.saifpasha.com/local-ai-setup"><img src="assets/card-local.png" alt="Local AI, AI you own" width="32%"></a>
+  <a href="https://silverthreadlabs.com"><img src="assets/card-silverthread.png" alt="Silverthread Labs" width="32%"></a>
+</p>
 
 ### Find me
 
-[saifpasha.com](https://www.saifpasha.com) · [Hugging Face](https://huggingface.co/saifpasha) · [YouTube](https://www.youtube.com/@saifpasha_com) · [LinkedIn](https://www.linkedin.com/in/thesaifpasha) · [X](https://x.com/thesaifpasha)
+<p>
+  <a href="https://www.saifpasha.com"><img src="assets/btn-site.png" alt="saifpasha.com" height="40"></a>
+  <a href="https://huggingface.co/saifpasha"><img src="assets/btn-hf.png" alt="Hugging Face" height="40"></a>
+  <a href="https://www.youtube.com/@saifpasha_com"><img src="assets/btn-youtube.png" alt="YouTube" height="40"></a>
+  <a href="https://www.linkedin.com/in/thesaifpasha"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="40"></a>
+  <a href="https://x.com/thesaifpasha"><img src="assets/btn-x.png" alt="X" height="40"></a>
+</p>
