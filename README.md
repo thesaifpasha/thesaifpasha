@@ -1,3 +1,5 @@
+<img src="header.gif" alt="Be sovereign or be owned" width="100%">
+
 # Saif Pasha
 
 **Agentic builder and tech founder. Architecting private, local-first AI from home labs to the enterprise.**
